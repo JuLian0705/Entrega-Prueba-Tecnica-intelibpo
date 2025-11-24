@@ -24,7 +24,7 @@ Se uso DataFrames de pandas para poder simular las tablas mediante consola y apl
 Tambien se tuvo que utilizar funciones de agrupacion tales como (GROUPY) Para calcular valores agregados como el metodo acumulado de pagos.
 
 ### Pasos para ejecutar y clonar 
-1. git clone https://github.com/JuLian0705/Prueba-Tecnica-intelibpo.git
+1. git clone https://github.com/JuLian0705/Entrega-Prueba-Tecnica-intelibpo
 
 2. python src/main.py
 
